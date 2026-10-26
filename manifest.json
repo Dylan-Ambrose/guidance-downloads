@@ -9,12 +9,12 @@
     "Forgot your password? Guidance can now email you a sign-in code"
   ],
   "mac": {
-    "version": "2.67.0",
-    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.67.0/Guidance.dmg",
+    "version": "2.68.0",
+    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.68.0/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
       "A new look that matches the Averic iPhone apps, light and dark",
-      "Your account sits at the foot of the sidebar, beside Settings",
+      "Every page uses the width of the window: your library, the Dashboard and Settings spread out",
       "Choices open as trays at the foot of the window, and Settings drops down from the top"
     ]
   }
