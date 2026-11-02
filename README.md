@@ -51,6 +51,9 @@ updates it.
   Guidance is dev; signed out, Free and Pro never see it. Any other value hides
   the app from everyone, so a typo fails closed. Read by Guidance 2.57.0 and
   later.
+  Ergo's two manifests (`ergo-downloads`, `ergo-snippet-downloads`) carry
+  `"audience": "retired"` since 2 November 2026, the day Ergo was dropped: no
+  Guidance offers them, and a copy already installed is still found.
 - `"listed": false`: the older switch, hiding the card from everyone. Guidance
   before 2.57.0 knows only this one, so a dev-only app should carry both
   `"audience": "dev"` and `"listed": false` until every install has updated.
