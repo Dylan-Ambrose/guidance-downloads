@@ -9,11 +9,13 @@
     "Forgot your password? Guidance can now email you a sign-in code"
   ],
   "mac": {
-    "version": "2.69.0",
-    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.69.0/Guidance.dmg",
+    "version": "2.70.0",
+    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.70.0/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "The sign-in page: Remember me and Forgot password on one line, Apple, GitHub and Google as three blocks under Login, Sign up beneath them and Skip in the corner"
+      "Dark mode is a step lighter, the same greys as Slate and the iPhone apps",
+      "The sign-in page is built from Slate's components: the 48px fields and Login, Remember me and Forgot password on one line, three icon blocks, Sign up beneath them and Skip in the corner",
+      "No circle beside the page's title, the Slate mark sits bare in the sidebar, and the toggle knobs sit centred in their pills"
     ]
   }
 }
