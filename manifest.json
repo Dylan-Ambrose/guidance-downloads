@@ -9,13 +9,11 @@
     "Forgot your password? Guidance can now email you a sign-in code"
   ],
   "mac": {
-    "version": "2.68.0",
-    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.68.0/Guidance.dmg",
+    "version": "2.69.0",
+    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.69.0/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "A new look that matches the Averic iPhone apps, light and dark",
-      "Every page uses the width of the window: your library, the Dashboard and Settings spread out",
-      "Choices open as trays at the foot of the window, and Settings drops down from the top"
+      "The sign-in page: Remember me and Forgot password on one line, Apple, GitHub and Google as three blocks under Login, Sign up beneath them and Skip in the corner"
     ]
   }
 }
