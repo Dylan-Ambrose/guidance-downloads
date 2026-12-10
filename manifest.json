@@ -9,13 +9,14 @@
     "Forgot your password? Guidance can now email you a sign-in code"
   ],
   "mac": {
-    "version": "2.70.0",
-    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.70.0/Guidance.dmg",
+    "version": "2.71.0",
+    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.71.0/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "Dark mode is a step lighter, the same greys as Slate and the iPhone apps",
-      "The sign-in page is built from Slate's components: the 48px fields and Login, Remember me and Forgot password on one line, three icon blocks, Sign up beneath them and Skip in the corner",
-      "No circle beside the page's title, the Slate mark sits bare in the sidebar, and the toggle knobs sit centred in their pills"
+      "A new look: the sidebar and the page sit as two soft islands on a warm frame, in a new typeface and new icons",
+      "Search lives at the top of the sidebar, the lists fold from their headings, and the sidebar slides away and back",
+      "In full screen on a Mac the sidebar button moves to the far left, where the window buttons were",
+      "Settings drops in without the bounce"
     ]
   }
 }
