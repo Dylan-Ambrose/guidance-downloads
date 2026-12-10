@@ -1,12 +1,13 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.66.0",
-  "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.66.0/Guidance-Setup.exe",
+  "version": "2.71.0",
+  "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.71.0/Guidance-Setup.exe",
   "notes": [
-    "Settings, Account: link Apple, Google or GitHub, and delete your Averic account if you ever want to",
-    "Theme can follow your computer's light or dark setting",
-    "Forgot your password? Guidance can now email you a sign-in code"
+    "- A new look: the sidebar and the page sit as two soft islands on a warm frame, in a new typeface and new icons",
+    "- Search lives at the top of the sidebar, the lists fold from their headings, and the sidebar slides away and back",
+    "- In full screen on a Mac the sidebar button moves to the far left, where the window buttons were",
+    "- Settings drops in without the bounce"
   ],
   "mac": {
     "version": "2.71.0",
