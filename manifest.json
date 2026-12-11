@@ -1,10 +1,10 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.72.1",
-  "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.72.1/Guidance-Setup.exe",
+  "version": "2.73.0",
+  "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.73.0/Guidance-Setup.exe",
   "notes": [
-    "Guidance opens again on Windows for everyone who switched on crash reports"
+    "Ergo is gone from Guidance: it is no longer offered, and an old Ergo card drops out of your library on its own"
   ],
   "mac": {
     "version": "2.73.0",
