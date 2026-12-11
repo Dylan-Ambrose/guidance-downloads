@@ -1,12 +1,10 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.72.0",
-  "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.72.0/Guidance-Setup.exe",
+  "version": "2.72.1",
+  "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.72.1/Guidance-Setup.exe",
   "notes": [
-    "A new setup for first-time users: one question a screen, with the apps you pick downloading while you finish",
-    "Run it again any time from Settings, About, Run setup",
-    "Buttons have softer, rounder corners"
+    "Guidance opens again on Windows for everyone who switched on crash reports"
   ],
   "mac": {
     "version": "2.72.0",
