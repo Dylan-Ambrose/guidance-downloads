@@ -10,14 +10,13 @@
     "Settings drops in without the bounce"
   ],
   "mac": {
-    "version": "2.71.0",
-    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.71.0/Guidance.dmg",
+    "version": "2.72.0",
+    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.72.0/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "A new look: the sidebar and the page sit as two soft islands on a warm frame, in a new typeface and new icons",
-      "Search lives at the top of the sidebar, the lists fold from their headings, and the sidebar slides away and back",
-      "In full screen on a Mac the sidebar button moves to the far left, where the window buttons were",
-      "Settings drops in without the bounce"
+      "A new setup for first-time users: one question a screen, with the apps you pick downloading while you finish",
+      "Run it again any time from Settings, About, Run setup",
+      "Buttons have softer, rounder corners"
     ]
   }
 }
