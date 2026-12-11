@@ -7,13 +7,11 @@
     "Guidance opens again on Windows for everyone who switched on crash reports"
   ],
   "mac": {
-    "version": "2.72.0",
-    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.72.0/Guidance.dmg",
+    "version": "2.73.0",
+    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.73.0/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "A new setup for first-time users: one question a screen, with the apps you pick downloading while you finish",
-      "Run it again any time from Settings, About, Run setup",
-      "Buttons have softer, rounder corners"
+      "Ergo is gone from Guidance: it is no longer offered, and an old Ergo card drops out of your library on its own"
     ]
   }
 }
