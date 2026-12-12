@@ -7,11 +7,11 @@
     "Slate's card shows its new pebble."
   ],
   "mac": {
-    "version": "2.73.0",
-    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.73.0/Guidance.dmg",
+    "version": "2.73.1",
+    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.73.1/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "Ergo is gone from Guidance: it is no longer offered, and an old Ergo card drops out of your library on its own"
+      "Slate's card shows its new pebble."
     ]
   }
 }
