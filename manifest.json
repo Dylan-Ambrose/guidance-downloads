@@ -1,10 +1,10 @@
 {
   "id": "guidance",
   "name": "Guidance",
-  "version": "2.73.1",
-  "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.73.1/Guidance-Setup.exe",
+  "version": "2.73.2",
+  "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.73.2/Guidance-Setup.exe",
   "notes": [
-    "Slate's card shows its new pebble."
+    "Pro yearly now costs \u00a329.99 a year, about \u00a32.50 a month."
   ],
   "mac": {
     "version": "2.73.1",
