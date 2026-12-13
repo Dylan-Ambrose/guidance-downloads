@@ -7,11 +7,11 @@
     "Pro yearly now costs \u00a329.99 a year, about \u00a32.50 a month."
   ],
   "mac": {
-    "version": "2.73.1",
-    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.73.1/Guidance.dmg",
+    "version": "2.73.2",
+    "download_url": "https://github.com/Dylan-Ambrose/guidance-downloads/releases/download/v2.73.2/Guidance.dmg",
     "install_check_path": "/Applications/Guidance.app",
     "notes": [
-      "Slate's card shows its new pebble."
+      "Pro yearly now costs \u00a329.99 a year, about \u00a32.50 a month."
     ]
   }
 }
